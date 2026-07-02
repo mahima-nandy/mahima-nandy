@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mahima 👋
 
-<!--
-**mahima-nandy/mahima-nandy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science (AI & ML) student at SRM Institute of Science and Technology.
 
-Here are some ideas to get you started:
+I'm passionate about building impactful AI solutions, participating in hackathons, and continuously learning new technologies. My repositories showcase projects in AI, machine learning, web development, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Tech Stack
+- Python
+- Java
+- C
+- HTML • CSS • JavaScript
+- Git & GitHub
+
+### Currently
+- 🤖 Building AI projects
+- 🏆 Participating in hackathons
+- 📚 Learning Full-Stack Development
+- 🌱 Exploring Open Source
+
+### ⚡ Fun fact: 
+- I love dancing, I am contirbuting to the hiphop community since 2024
+- I love painting canvas is my route for a long drive
+- I am a sports freak 
+- and I kinda manage them well
 -->
