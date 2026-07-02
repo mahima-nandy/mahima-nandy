@@ -22,4 +22,4 @@ I'm passionate about building impactful AI solutions, participating in hackathon
 - I love painting canvas is my route for a long drive
 - I am a sports freak 
 - and I kinda manage them well
--->
+  
